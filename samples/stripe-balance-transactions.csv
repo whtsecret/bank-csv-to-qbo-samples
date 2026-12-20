@@ -1,0 +1,7 @@
+Created (UTC),Description,Amount,Fee,Net,Currency,Type
+2026-12-16,"Stripe Payout to Checking *4821",1845.20,0.00,1845.20,USD,payout
+2026-12-15,"Invoice #INV-2091 Acme Consulting & Design",650.00,19.15,630.85,USD,charge
+2026-12-14,"Annual SaaS Subscription - Pro Plan",299.00,8.97,290.03,USD,charge
+2026-12-12,"Stripe Processing Fee Reversal",-4.25,0.00,-4.25,USD,adjustment
+2026-12-10,"Customer Refund #INV-2044",-120.00,0.00,-120.00,USD,refund
+2026-12-08,"Monthly Retainer - Northwind & Co",1200.00,35.10,1164.90,USD,charge

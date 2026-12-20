@@ -1,0 +1,13 @@
+Description,,Summary Amt.
+Beginning balance as of 12/01/2026,,"12,450.00"
+Total credits,,"8,440.25"
+Total debits,,"-1,527.40"
+Ending balance as of 12/16/2026,,"19,362.85"
+
+Posted Date,Reference,Payee,Check Number,Debit,Credit
+12/01/2026,,"Beginning balance as of 12/01/2026",,,
+12/16/2026,"ACH-9012","INTUIT QUICKBOOKS SUBSCRIPTION",,95.00,
+12/14/2026,"CHK-1042","RIVERFRONT CPA & ADVISORY LLC",1042,1250.00,
+12/11/2026,"DEP-7741","SHOPIFY MERCHANT SETTLEMENT",,,5640.25
+12/09/2026,"ACH-8830","VERIZON WIRELESS & FIBER",,182.40,
+12/04/2026,"DEP-7690","B2B RETAINER WIRE #882",,,2800.00
