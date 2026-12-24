@@ -10,6 +10,7 @@ Need to convert a real bank CSV to `.QBO` **locally in your browser with zero se
 - **Bank of America Messy Summary Cleaner (`INTU.BID 6812`):** [Bank of America CSV to QBO Converter](https://bankcsvtoqbo.com/bank-of-america-csv-to-qbo)
 - **American Express Auto Sign-Flip (`INTU.BID 3101`):** [Amex CSV to QBO Converter](https://bankcsvtoqbo.com/amex-csv-to-qbo)
 - **Stripe & PayPal Multi-Currency (`INTU.BID 2430`):** [Stripe & PayPal CSV to QBO Converter](https://bankcsvtoqbo.com/stripe-csv-to-qbo)
+- **NEW — Digital & Scanned PDF Bank Statements → `.QBO` (100% Local OCR + Reconciliation):** [PDF Bank Statement to QBO Converter](https://bankcsvtoqbo.com/pdf-bank-statement-to-qbo) *(free Chase PDF sample & 5-row `.QBO` preview export before paying; [Pricing](https://bankcsvtoqbo.com/pricing))*
 
 ---
 
