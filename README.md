@@ -1,19 +1,53 @@
 # Free Bank CSV to QuickBooks `.QBO` Samples & OFX 1.02 Troubleshooting Guide
 
-> **100% synthetic, anonymized sample CSV files** demonstrating the exact formatting quirks that break QuickBooks Desktop and QuickBooks Online Web Connect (`.QBO`) imports — plus verified `INTU.BID` codes and `OL-221` / `OL-222` fixes.
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Need to convert a real bank CSV to `.QBO` **locally in your browser with zero server uploads (`$0` free forever)**? Use our pre-configured browser-local converters:
+> **Updated December 28, 2026** — **100% synthetic, anonymized sample CSV files** demonstrating the exact formatting quirks that break QuickBooks Desktop and QuickBooks Online Web Connect (`.QBO`) imports — plus verified `INTU.BID` codes and `OL-221` / `OL-222` fixes.
 
-- **All Banks (Multi-CSV Batch Merge & Deduplication):** [BankCSVtoQBO.com](https://bankcsvtoqbo.com/)
-- **JPMorgan Chase (`INTU.BID 10898`):** [Chase CSV to QBO Converter](https://bankcsvtoqbo.com/chase-csv-to-qbo)
-- **Wells Fargo Headerless 5-Column (`INTU.BID 3000`):** [Wells Fargo CSV to QBO Converter](https://bankcsvtoqbo.com/wells-fargo-csv-to-qbo)
-- **Bank of America Messy Summary Cleaner (`INTU.BID 6812`):** [Bank of America CSV to QBO Converter](https://bankcsvtoqbo.com/bank-of-america-csv-to-qbo)
-- **American Express Auto Sign-Flip (`INTU.BID 3101`):** [Amex CSV to QBO Converter](https://bankcsvtoqbo.com/amex-csv-to-qbo)
-- **Stripe & PayPal Multi-Currency (`INTU.BID 2430`):** [Stripe & PayPal CSV to QBO Converter](https://bankcsvtoqbo.com/stripe-csv-to-qbo)
-- **NEW — Digital & Scanned PDF Bank Statements → `.QBO` (100% Local OCR + Reconciliation):** [PDF Bank Statement to QBO Converter](https://bankcsvtoqbo.com/pdf-bank-statement-to-qbo) *(free Chase PDF sample & 5-row `.QBO` preview export before paying; [Pricing](https://bankcsvtoqbo.com/pricing))*
-- **Dedicated Bank PDF Pages:** [Wells Fargo PDF → QBO](https://bankcsvtoqbo.com/wells-fargo-pdf-to-qbo) · [Bank of America PDF → QBO](https://bankcsvtoqbo.com/bank-of-america-pdf-to-qbo) · [Chase PDF → QBO](https://bankcsvtoqbo.com/chase-pdf-to-qbo) · [Credit Card PDF → QBO](https://bankcsvtoqbo.com/credit-card-pdf-to-qbo)
-- **Free Reverse Tools (`$0`):** [QFX to CSV Converter](https://bankcsvtoqbo.com/qfx-to-csv-converter) · [OFX to CSV Converter](https://bankcsvtoqbo.com/ofx-to-csv-converter)
-- **Security Audit:** [How to verify zero uploads yourself in Chrome DevTools (`PRIVACY-VERIFICATION.md`)](PRIVACY-VERIFICATION.md)
+---
+
+## Free to Use in Articles, QA & Tools (`CC BY 4.0` Attribution License)
+
+All synthetic bank CSV fixtures, `INTU.BID` lookup tables, and OFX 1.02 troubleshooting documentation in this repository are released under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)** — **free for commercial and non-commercial use** in bookkeeping tutorials, QuickBooks help guides, parser test suites, and FinTech research, **provided you include a clear attribution link back to [`https://bankcsvtoqbo.com/`](https://bankcsvtoqbo.com/)**.
+
+### Quick Copy-Paste Attribution
+
+- **Markdown:**
+  ```markdown
+  Sample fixtures & OFX 1.02 reference: [BankCSVtoQBO](https://bankcsvtoqbo.com/) ([Open GitHub Samples](https://github.com/whtsecret/bank-csv-to-qbo-samples), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+  ```
+- **HTML:**
+  ```html
+  <p>Sample fixtures &amp; OFX 1.02 reference: <a href="https://bankcsvtoqbo.com/">BankCSVtoQBO</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+  ```
+- **Plain Text / Docs / Tutorials:**
+  ```text
+  Source: BankCSVtoQBO (https://bankcsvtoqbo.com/) — CC BY 4.0
+  ```
+
+---
+
+## Live Browser-Local Converters (Zero File Uploads)
+
+Need to convert real bank CSV, QIF, QFX, OFX, or PDF statements **locally in your browser with zero server uploads**?
+
+- **NEW — All-in-One Format Hub (CSV, PDF, QIF, QFX, OFX):** [QBO File Converter Hub](https://bankcsvtoqbo.com/qbo-file-converter)
+- **NEW — Free QIF to `.QBO` Converter (`$0`, Offline-Ready):** [QIF to QBO Converter](https://bankcsvtoqbo.com/qif-to-qbo-converter)
+- **Free Multi-CSV Batch Merge & Deduplication (`$0` Forever):** [BankCSVtoQBO.com](https://bankcsvtoqbo.com/)
+- **Dedicated Bank CSV → `.QBO` Presets (`$0`):**
+  - [Chase CSV → QBO (`INTU.BID 10898`)](https://bankcsvtoqbo.com/chase-csv-to-qbo)
+  - [Wells Fargo Headerless 5-Column (`INTU.BID 3000`)](https://bankcsvtoqbo.com/wells-fargo-csv-to-qbo)
+  - [Bank of America Summary Cleaner (`INTU.BID 6812`)](https://bankcsvtoqbo.com/bank-of-america-csv-to-qbo)
+  - [American Express Auto Sign-Flip (`INTU.BID 3101`)](https://bankcsvtoqbo.com/amex-csv-to-qbo)
+  - [Stripe & PayPal Multi-Currency (`INTU.BID 2430`)](https://bankcsvtoqbo.com/stripe-csv-to-qbo)
+- **Digital & Scanned PDF Bank Statements → `.QBO` (Batch up to 12 PDFs, 100% Local OCR + Reconciliation):** [PDF Bank Statement to QBO Converter](https://bankcsvtoqbo.com/pdf-bank-statement-to-qbo) *(free Chase PDF sample & 5-row `.QBO` preview export before paying; [Pricing](https://bankcsvtoqbo.com/pricing))*
+- **Dedicated Bank PDF → `.QBO` Pages (7 Banks + Credit Cards):**
+  - [Chase PDF → QBO](https://bankcsvtoqbo.com/chase-pdf-to-qbo) · [Wells Fargo PDF → QBO](https://bankcsvtoqbo.com/wells-fargo-pdf-to-qbo) · [Bank of America PDF → QBO](https://bankcsvtoqbo.com/bank-of-america-pdf-to-qbo)
+  - **NEW:** [Capital One PDF → QBO](https://bankcsvtoqbo.com/capital-one-pdf-to-qbo) · [Citibank PDF → QBO](https://bankcsvtoqbo.com/citibank-pdf-to-qbo) · [American Express PDF → QBO](https://bankcsvtoqbo.com/amex-pdf-to-qbo) · [Credit Card PDF → QBO](https://bankcsvtoqbo.com/credit-card-pdf-to-qbo)
+- **Free Reverse Format Tools (`$0`, Offline-Ready):** [QFX to CSV Converter](https://bankcsvtoqbo.com/qfx-to-csv-converter) · [OFX to CSV Converter](https://bankcsvtoqbo.com/ofx-to-csv-converter)
+- **Security & Error Guides:** [Fix QuickBooks Errors OL-221 & OL-222](https://bankcsvtoqbo.com/fix-ol-221-ol-222) · [Zero-Upload Chrome DevTools Audit (`PRIVACY-VERIFICATION.md`)](PRIVACY-VERIFICATION.md)
+
+> **Upcoming January 2027 Tax-Season Tools (in development):** Local `QFX → QBO`, `OFX → QBO`, `Excel (.XLSX) → QBO`, `QBO → IIF`, and `QBO → Excel` converters, plus dedicated presets for Navy Federal, US Bank, Truist, Ally, Wise, Square, and Mercury.
 
 ---
 
@@ -37,9 +71,9 @@ Need to convert a real bank CSV to `.QBO` **locally in your browser with zero se
 | **JPMorgan Chase** | `10898` | `<BANKMSGSRSV1>` / `<CREDITCARDMSGSRSV1>` | Switch Account Type to Card for Chase Ink/Sapphire |
 | **Bank of America** | `6812` | `<BANKMSGSRSV1>` | Fallback to `3000` if legacy `fidir.txt` rejects `6812` |
 | **American Express** | `3101` | `<CREDITCARDMSGSRSV1>` | Always verify purchases are negative (`-`) |
-| **Capital One** | `1009` | `<CREDITCARDMSGSRSV1>` | Split Debit/Credit ready |
+| **Capital One** | `1009` | `<CREDITCARDMSGSRSV1>` | Split Debit/Credit & dual-date strip ready |
 | **Citibank** | `24909` | `<BANKMSGSRSV1>` / `<CREDITCARDMSGSRSV1>` | Watch parenthesized negatives like `($45.00)` |
-| **Generic / Stripe / PayPal / Wise** | `2430` | `<BANKMSGSRSV1>` | Safe universal clearing-account ID |
+| **Generic / Stripe / PayPal / Wise / Mercury** | `2430` | `<BANKMSGSRSV1>` | Safe universal clearing-account ID |
 
 ---
 
@@ -49,4 +83,4 @@ See [`OFX-102-QUICKBOOKS-CHECKLIST.md`](OFX-102-QUICKBOOKS-CHECKLIST.md) or the 
 
 ## License
 
-MIT License — all sample CSVs contain 100% fictional test data for accounting QA and parser testing.
+Licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)** — all sample CSVs contain 100% synthetic, fictional test data for accounting QA and parser testing. Free for commercial and editorial reuse with an attribution link back to [`https://bankcsvtoqbo.com/`](https://bankcsvtoqbo.com/).
