@@ -31,23 +31,22 @@ All synthetic bank CSV fixtures, `INTU.BID` lookup tables, and OFX 1.02 troubles
 
 Need to convert real bank CSV, QIF, QFX, OFX, or PDF statements **locally in your browser with zero server uploads**?
 
-- **NEW — All-in-One Format Hub (CSV, PDF, QIF, QFX, OFX):** [QBO File Converter Hub](https://bankcsvtoqbo.com/qbo-file-converter)
-- **NEW — Free QIF to `.QBO` Converter (`$0`, Offline-Ready):** [QIF to QBO Converter](https://bankcsvtoqbo.com/qif-to-qbo-converter)
+- **All-in-One Format Hub (CSV, PDF, Excel, QIF, QFX, OFX, IIF):** [QBO File Converter Hub](https://bankcsvtoqbo.com/qbo-file-converter)
+- **NEW (v22) — Local Financial Format Converters (`$0`, Zero-CDN, Offline-Ready):**
+  - [QFX to QBO Converter](https://bankcsvtoqbo.com/qfx-to-qbo-converter) · [OFX to QBO Converter](https://bankcsvtoqbo.com/ofx-to-qbo-converter) · [Excel (.XLSX) to QBO Converter](https://bankcsvtoqbo.com/excel-to-qbo-converter)
+  - [QBO to IIF Converter (QuickBooks Desktop)](https://bankcsvtoqbo.com/qbo-to-iif-converter) · [QBO to Excel Converter](https://bankcsvtoqbo.com/qbo-to-excel-converter) · [QIF to QBO Converter](https://bankcsvtoqbo.com/qif-to-qbo-converter)
 - **Free Multi-CSV Batch Merge & Deduplication (`$0` Forever):** [BankCSVtoQBO.com](https://bankcsvtoqbo.com/)
-- **Dedicated Bank CSV → `.QBO` Presets (`$0`):**
-  - [Chase CSV → QBO (`INTU.BID 10898`)](https://bankcsvtoqbo.com/chase-csv-to-qbo)
-  - [Wells Fargo Headerless 5-Column (`INTU.BID 3000`)](https://bankcsvtoqbo.com/wells-fargo-csv-to-qbo)
-  - [Bank of America Summary Cleaner (`INTU.BID 6812`)](https://bankcsvtoqbo.com/bank-of-america-csv-to-qbo)
-  - [American Express Auto Sign-Flip (`INTU.BID 3101`)](https://bankcsvtoqbo.com/amex-csv-to-qbo)
-  - [Stripe & PayPal Multi-Currency (`INTU.BID 2430`)](https://bankcsvtoqbo.com/stripe-csv-to-qbo)
+- **Dedicated Bank CSV → `.QBO` Presets (`$0`, 8 Banks + Fintechs):**
+  - [Chase (`INTU.BID 10898`)](https://bankcsvtoqbo.com/chase-csv-to-qbo) · [Wells Fargo (`INTU.BID 3000`)](https://bankcsvtoqbo.com/wells-fargo-csv-to-qbo) · [Bank of America (`INTU.BID 6812`)](https://bankcsvtoqbo.com/bank-of-america-csv-to-qbo) · [American Express (`INTU.BID 3101`)](https://bankcsvtoqbo.com/amex-csv-to-qbo)
+  - **NEW (v22):** [Navy Federal (`INTU.BID 14545`)](https://bankcsvtoqbo.com/navy-federal-csv-to-qbo) · [U.S. Bank (`INTU.BID 2153`)](https://bankcsvtoqbo.com/us-bank-csv-to-qbo) · [Mercury (`INTU.BID 2430`)](https://bankcsvtoqbo.com/mercury-csv-to-qbo) · [Stripe & PayPal (`INTU.BID 2430`)](https://bankcsvtoqbo.com/stripe-csv-to-qbo)
 - **Digital & Scanned PDF Bank Statements → `.QBO` (Batch up to 12 PDFs, 100% Local OCR + Reconciliation):** [PDF Bank Statement to QBO Converter](https://bankcsvtoqbo.com/pdf-bank-statement-to-qbo) *(free Chase PDF sample & 5-row `.QBO` preview export before paying; [Pricing](https://bankcsvtoqbo.com/pricing))*
 - **Dedicated Bank PDF → `.QBO` Pages (7 Banks + Credit Cards):**
   - [Chase PDF → QBO](https://bankcsvtoqbo.com/chase-pdf-to-qbo) · [Wells Fargo PDF → QBO](https://bankcsvtoqbo.com/wells-fargo-pdf-to-qbo) · [Bank of America PDF → QBO](https://bankcsvtoqbo.com/bank-of-america-pdf-to-qbo)
-  - **NEW:** [Capital One PDF → QBO](https://bankcsvtoqbo.com/capital-one-pdf-to-qbo) · [Citibank PDF → QBO](https://bankcsvtoqbo.com/citibank-pdf-to-qbo) · [American Express PDF → QBO](https://bankcsvtoqbo.com/amex-pdf-to-qbo) · [Credit Card PDF → QBO](https://bankcsvtoqbo.com/credit-card-pdf-to-qbo)
+  - [Capital One PDF → QBO](https://bankcsvtoqbo.com/capital-one-pdf-to-qbo) · [Citibank PDF → QBO](https://bankcsvtoqbo.com/citibank-pdf-to-qbo) · [American Express PDF → QBO](https://bankcsvtoqbo.com/amex-pdf-to-qbo) · [Credit Card PDF → QBO](https://bankcsvtoqbo.com/credit-card-pdf-to-qbo)
 - **Free Reverse Format Tools (`$0`, Offline-Ready):** [QFX to CSV Converter](https://bankcsvtoqbo.com/qfx-to-csv-converter) · [OFX to CSV Converter](https://bankcsvtoqbo.com/ofx-to-csv-converter)
 - **Security & Error Guides:** [Fix QuickBooks Errors OL-221 & OL-222](https://bankcsvtoqbo.com/fix-ol-221-ol-222) · [Zero-Upload Chrome DevTools Audit (`PRIVACY-VERIFICATION.md`)](PRIVACY-VERIFICATION.md)
 
-> **Upcoming January 2027 Tax-Season Tools (in development):** Local `QFX → QBO`, `OFX → QBO`, `Excel (.XLSX) → QBO`, `QBO → IIF`, and `QBO → Excel` converters, plus dedicated presets for Navy Federal, US Bank, Truist, Ally, Wise, Square, and Mercury.
+> **Upcoming January 2027 Tax-Season Tools (in development):** Local `QFX / OFX File Viewer`, `CSV → IIF`, `CSV → QFX / OFX`, `PDF Bank Statement → Excel`, `IIF / QFX Format Reference`, and `ACH Trace Number` lookup guides, plus presets for Truist, Ally, Wise, and Square.
 
 ---
 
